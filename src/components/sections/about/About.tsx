@@ -15,15 +15,11 @@ const About = () => {
                 {/* PT Protonema */}
                 <div className="mt-12 md:mt-16 md:ml-20 relative">
                     <div className="absolute right-1 md:-left-16 top-1 text-xl md:text-2xl">💼</div>
-                    <div className="font-semibold text-navy text-lg md:text-2xl leading-10">2022 - Present</div>
+                    <div className="font-semibold text-navy text-lg md:text-2xl leading-10">2022 - 2025</div>
                     <div className="font-normal text-navy text-base md:text-lg lg:text-xl leading-relaxed mt-2 md:mt-4">
                         <div className="font-semibold">Operational Staff - PT Protonema</div>
                         <div className="mt-2">
-                            At PT Protonema, I've had the opportunity to contribute across various teams and projects.
-                            I've been assigned as a System Administrator, Frontend Developer, and currently serve as an
-                            Application Support (Operational). <br />
-                            This role has enriched my understanding of IT infrastructure management, user interface
-                            development, and application support in production environments.
+                            Throughout nearly three years of my career at PT Protonema, I progressed through various strategic roles that provided comprehensive experience within the company's technology ecosystem. Starting as a System Administrator, I managed the company's IT infrastructure, ensured system stability, and handled various operational technical challenges. I then transitioned to a Frontend Developer role, where I developed user-friendly and responsive user interfaces, collaborating with cross-functional teams to create optimal digital experiences. In the final phase, I took on the responsibility as IT Application Support within the Operational division, handling technical support for production applications and ensuring enterprise service continuity. This career journey has equipped me with a holistic understanding of the information technology lifecycle, from basic infrastructure to application implementation in dynamic business environments.
                         </div>
                     </div>
                 </div>
@@ -35,10 +31,7 @@ const About = () => {
                     <div className="font-normal text-navy text-base md:text-lg lg:text-xl leading-relaxed mt-2 md:mt-4">
                         <div className="font-semibold">Computer Science - Cakrawala University</div>
                         <div className="mt-2">
-                            As a Computer Science student, I've been learning not only the technical aspects of
-                            application development, but also gaining knowledge in computer networking, UI/UX,
-                            information security, and other disciplines that build a well-rounded understanding of
-                            modern digital technology.
+                            As a Computer Science student at Cakrawala University, I am not only learning the technical aspects of application development, but also gaining in-depth knowledge in computer networking, UI/UX design, information security, algorithms, and various other disciplines that build a comprehensive understanding of modern digital technology. The combination of academic learning and practical experience from the professional world creates a strong synergy, enabling me to understand not only technical implementation, but also the theoretical foundations that underlie the development of complex information technology systems.
                         </div>
                     </div>
                 </div>
