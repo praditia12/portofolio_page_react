@@ -2,13 +2,15 @@ import Button from "../../common/Button/Button";
 import { Download } from "lucide-react";
 
 const Hero = () => {
+    //link to resume
+    const resumeLink = "https://docs.google.com/document/d/1_0T35a3tszaA1hseMNcH3p6OMjkVgOT5/edit?usp=sharing&ouid=117400955633940897093&rtpof=true&sd=true";
     const handleResumeClick = () => {
-        window.open("https://drive.google.com/file/d/1fMibswZwzB-JpZXzz585-JMaI6fM2PEr/view?usp=sharing", "_blank");
+        window.open(resumeLink, "_blank");
     };
 
     return (
         <section id="Home">
-            <div className="flex flex-col-reverse lg:flex-row items-center justify-between gap-12 max-w-7xl mx-auto px-4 md:px-6 pt-24 md:pt-32">
+            <div className="flex flex-col-reverse lg:flex-row items-center justify-between gap-12 max-w-7xl mx-auto px-4 md:px-6 pt-24 md:pt-32 lg:pt-40 lg:pb-24">
                 {/* Left Content */}
                 <div className="flex flex-col gap-4 text-center lg:text-left">
                     <p className="text-xl md:text-2xl text-navy font-medium">Hello, I'm Adit,</p>
@@ -18,7 +20,7 @@ const Hero = () => {
                         <span className="text-navy block">Developer</span>
                     </h1>
 
-                    <p className="text-base md:text-xl text-navy font-medium">Based in Jakarta, Indonesia</p>
+                    <p className="text-base md:text-xl text-navy font-medium">Based in Subang, West Java, Indonesia</p>
 
                     <div className="mt-4 md:mt-6">
                         <Button
